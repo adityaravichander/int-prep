@@ -1,0 +1,9 @@
+{
+  "sensor_id": "S001",
+  "value": 42.3,
+  "status": "OK",
+  "tags": [
+    "temp",
+    "active"
+  ]
+}
